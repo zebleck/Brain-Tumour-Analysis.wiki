@@ -8,6 +8,6 @@ We invite you to contribute to the wiki by providing feedback, suggesting improv
 
 Table of contents
 
-* [Model card](/model-card)
+* [Model card](https://github.com/zebleck/Brain-Tumour-Analysis/wiki/model-card)
 
-* [Application Readme](/application-readme)
+* [Application Readme](https://github.com/zebleck/Brain-Tumour-Analysis/wiki/application-readme)
