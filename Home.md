@@ -6,7 +6,7 @@ Within this wiki, you will find detailed documentation covering project goals, m
 
 We invite you to contribute to the wiki by providing feedback, suggesting improvements, or sharing related research and resources. Together, let us advance the field of brain tumor classification and contribute to the development of innovative solutions.
 
-Table of contents
+## Table of contents
 
 * [Model card](https://github.com/zebleck/Brain-Tumour-Analysis/wiki/model-card)
 
