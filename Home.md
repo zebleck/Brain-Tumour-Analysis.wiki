@@ -12,4 +12,4 @@ Within this wiki, you will find detailed documentation covering project goals, m
 
 ## About us
 
-The project was conducted by Fabian Kontor, Jan-Vincent Mock and Maximilian Zehender as part of the Biomedical Image Analysis seminar.
+The project was conducted by Fabian Kontor, Jan-Vincent Mock and Maximilian Zehender at the University Heidelberg as part of the Biomedical Image Analysis seminar.
